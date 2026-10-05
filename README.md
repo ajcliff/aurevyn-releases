@@ -1,0 +1,2 @@
+# aurevyn-releases
+VERSION RELEASES
